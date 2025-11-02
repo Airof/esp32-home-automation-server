@@ -1,0 +1,10 @@
+{
+  "files.associations": {
+    "esp_wifi.h": "c",
+    "index.h": "c",
+    "passwd.h": "c",
+    "socket.h": "c",
+    "esp_event.h": "c"
+  },
+  "ros.distro": "jazzy"
+}
